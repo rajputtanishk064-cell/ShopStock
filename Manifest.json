@@ -1,0 +1,19 @@
+{
+  "name": "ShopStock",
+  "short_name": "ShopStock",
+  "description": "Shop inventory and sales management",
+  "start_url": "/ShopStock/",
+  "scope": "/ShopStock/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f7f5",
+  "theme_color": "#1646d8",
+  "icons": [
+    {
+      "src": "/ShopStock/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
