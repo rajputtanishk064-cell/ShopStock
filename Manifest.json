@@ -10,10 +10,10 @@
   "theme_color": "#1646d8",
   "icons": [
     {
-      "src": "/ShopStock/icon.svg",
+      "src": "/ShopStock/icon.png",
       "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
