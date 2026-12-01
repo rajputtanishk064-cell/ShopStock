@@ -1,5 +1,4 @@
-{
-  "name": "ShopStock",
+name": "ShopStock",
   "short_name": "ShopStock",
   "description": "Shop inventory and sales management",
   "start_url": "/ShopStock/",
